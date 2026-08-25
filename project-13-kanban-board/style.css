@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+body { background: #0b0f19; color: #f1f5f9; min-height: 100vh; padding: 2rem; }
+.board-header { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto 2rem; flex-wrap: wrap; gap: 1rem; }
+.board-header h2 { color: #38bdf8; }
+.add-box { display: flex; gap: 8px; }
+.add-box input { padding: 8px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 6px; color: #fff; outline: none; width: 220px; }
+.add-box button { background: #0284c7; color: white; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+.board { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; max-width: 1100px; margin: 0 auto; }
+.column { background: #131c2e; border: 1px solid #1e293b; border-radius: 8px; padding: 1rem; display: flex; flex-direction: column; min-height: 450px; }
+.col-title { font-weight: 700; color: #94a3b8; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem; display: flex; justify-content: space-between; }
+.count { background: #1e293b; padding: 2px 8px; border-radius: 12px; color: #38bdf8; }
+.task-list { flex: 1; display: flex; flex-direction: column; gap: 0.75rem; }
+.task-card { background: #1e293b; border: 1px solid #334155; border-radius: 6px; padding: 12px; cursor: grab; display: flex; justify-content: space-between; align-items: center; }
+.task-card:active { cursor: grabbing; opacity: 0.5; }
+.task-card .del { background: transparent; border: none; color: #ef4444; font-weight: bold; cursor: pointer; padding: 0 4px; }
+.drag-over { background: rgba(56, 189, 248, 0.05); border-style: dashed; border-color: #38bdf8; }

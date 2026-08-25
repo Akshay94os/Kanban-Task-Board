@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kanban Task Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="board-header">
+    <h2>Sprint Task Board</h2>
+    <div class="add-box">
+      <input type="text" id="taskInput" placeholder="Add a new task..." />
+      <button id="addBtn">Add Card</button>
+    </div>
+  </div>
+
+  <div class="board">
+    <div class="column" data-status="todo">
+      <div class="col-title">To Do <span class="count" id="count-todo">0</span></div>
+      <div class="task-list" id="todo"></div>
+    </div>
+    <div class="column" data-status="inprogress">
+      <div class="col-title">In Progress <span class="count" id="count-inprogress">0</span></div>
+      <div class="task-list" id="inprogress"></div>
+    </div>
+    <div class="column" data-status="done">
+      <div class="col-title">Done <span class="count" id="count-done">0</span></div>
+      <div class="task-list" id="done"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
